@@ -1,0 +1,40 @@
+166.0.17.155:443#US New York 住宅 FiberState 直连183ms
+70.229.10.106:8443#US Slidell 住宅 ATT 直连189ms
+68.23.85.106:8443#US Mableton 住宅 AT&T 直连225ms
+45.8.157.193:8443#US Newark 住宅 NKtelecom 直连239ms
+162.230.251.4:443#US Southfield 住宅 ATT 直连244ms
+70.249.178.241:443#US Milwaukee 住宅 AT&T 直连245ms
+76.250.141.252:443#US Cedarburg 住宅 ATT 直连246ms
+71.168.153.36:443#US Trenton 住宅 Verizon 直连247ms
+162.83.155.58:443#US NewYork 住宅 Verizon 直连248ms
+74.88.195.29:443#US Parlin 住宅 Cablevision 直连263ms
+73.161.30.135:2053#US Sterling Heights 住宅 ComcastCable 直连275ms
+68.43.17.231:8443#US Clarkston 住宅 ComcastCable 直连279ms
+174.108.80.25:8443#US Matthews 住宅 Spectrum 直连284ms
+99.63.206.163:443#US Palatine 住宅 AT&T 直连318ms
+201.4.14.53:443#US San Jose 商宽 MisakaNetwork. 直连170ms
+173.249.208.168:8443#US San Jose 商宽 tzulo. 直连175ms
+69.63.194.132:8443#US 商宽 ISP 直连176ms
+179.255.123.150:2053#US 商宽 ISP 直连187ms
+198.160.7.51:443#US Burlington 商宽 PerfectoMobile 直连239ms
+173.249.206.215:8443#US San Jose 商宽 tzulo. 直连680ms
+179.255.152.148:8443#US Los Angeles 机房 NetCrew 直连173ms
+179.253.236.190:8443#US AS906 DMIT 179.253.236.190 直连174ms
+179.253.225.20:8443#US Los Angeles 机房 DMIT 直连177ms
+64.186.229.71:443#US Los Angeles 机房 DMIT 直连177ms
+179.255.151.109:2053#US Los Angeles 机房 DMIT 直连178ms
+154.17.19.37:8443#US Los Angeles 机房 DMIT 直连178ms
+144.34.161.46:443#US Los Angeles 机房 IT7Networks 直连178ms
+154.17.4.98:8443#US Los Angeles 机房 DMIT 直连179ms
+179.255.98.67:443#US Los Angeles 机房 NetCrew 直连180ms
+144.202.106.129:443#US San Jose 机房 TheConstant 直连181ms
+203.88.122.7:443#US Los Angeles 机房 Multacom 直连181ms
+179.255.152.92:8443#US AS906 DMIT 179.255.152.92 直连182ms
+141.101.122.160:443#US Ashburn 商宽TURN Oracle 入口529ms 193.122.170.23$turn://193.122.170.23:3478
+103.21.244.97:443#US Ashburn 商宽TURN HetznerOnline 入口527ms 178.156.251.236$turn://178.156.251.236:3478
+104.18.110.200:443#US Ashburn 商宽TURN Oracle 入口531ms 129.80.131.238$turn://129.80.131.238:3478
+104.16.50.40:443#US Hollywood 商宽TURN AT&T 入口534ms 12.192.169.147$turn://12.192.169.147:3478
+141.101.121.233:443#US Minneapolis 商宽TURN ComcastCable 入口541ms 68.59.32.98$turn://68.59.32.98:3478
+190.93.245.44:443#US Oviedo 商宽TURN Charter 入口543ms 68.205.216.112$turn://68.205.216.112:3478
+104.19.131.201:443#US Ashburn 商宽TURN Amazon.com. 入口544ms 54.237.42.1$turn://54.237.42.1:3478
+190.93.245.77:443#US Pomona 商宽TURN Frontier 入口544ms 47.149.8.95$turn://47.149.8.95:3478
